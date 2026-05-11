@@ -1,0 +1,25 @@
+{
+  "name": "solana-tx-doctor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hackathon-ready Solana transaction reliability diagnostic tool.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run build -w @solana-tx-doctor/classifier && npm run dev -w @solana-tx-doctor/dashboard",
+    "build": "npm run build -w @solana-tx-doctor/classifier && npm run build -w @solana-tx-doctor/sdk && npm run build -w @solana-tx-doctor/cli && npm run build -w @solana-tx-doctor/dashboard",
+    "start": "npm run start -w @solana-tx-doctor/dashboard",
+    "typecheck": "npm run typecheck -w @solana-tx-doctor/classifier && npm run typecheck -w @solana-tx-doctor/sdk && npm run typecheck -w @solana-tx-doctor/cli && npm run typecheck -w @solana-tx-doctor/dashboard",
+    "test": "npm run test -w @solana-tx-doctor/classifier && npm run test -w @solana-tx-doctor/sdk",
+    "txdoctor": "node packages/cli/dist/index.js"
+  },
+  "devDependencies": {
+    "@solana-tx-doctor/cli": "file:packages/cli",
+    "@solana-tx-doctor/sdk": "file:packages/sdk"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

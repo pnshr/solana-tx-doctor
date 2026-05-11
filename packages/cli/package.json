@@ -1,0 +1,23 @@
+{
+  "name": "@solana-tx-doctor/cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Command-line diagnostics for Solana TX Doctor.",
+  "type": "module",
+  "bin": {
+    "txdoctor": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@solana-tx-doctor/classifier": "0.1.0",
+    "@solana-tx-doctor/sdk": "0.1.0",
+    "@solana/web3.js": "^1.98.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}

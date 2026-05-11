@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "outputDirectory": "apps/dashboard/.next",
+  "env": {
+    "USE_MOCK_DATA": "true",
+    "SOLANA_CLUSTER": "devnet",
+    "PRIMARY_RPC_URL": "https://api.devnet.solana.com",
+    "FALLBACK_RPC_URL": "https://api.devnet.solana.com",
+    "TX_DOCTOR_HISTORY_PATH": "/tmp/diagnosis-history.json"
+  }
+}
